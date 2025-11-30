@@ -1,0 +1,3 @@
+﻿  FinalProblem_SmartCitySim.cpp
+C:\Users\tcwol\source\repos\FinalProblem_SmartCitySim\FinalProblem_SmartCitySim\FinalProblem_SmartCitySim.cpp(33,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  FinalProblem_SmartCitySim.vcxproj -> C:\Users\tcwol\source\repos\FinalProblem_SmartCitySim\x64\Debug\FinalProblem_SmartCitySim.exe
